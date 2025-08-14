@@ -1,5 +1,16 @@
 {
-  "name": "nigcoin",
-  "symbol": "MYC",
-  "description": "My ultra frugal Solana token."
+  "name": "ncoi1n",
+  "symbol": "TIK",
+  "description": "its n coin",
+  "image": "https://play-lh.googleusercontent.com/ZXv2Qgn_3PBmbA87hvCW0UA5YtFCMjCuUQuvkbZMUf8VhfZOqDE_4cg4oBk4GEjiCQ",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://play-lh.googleusercontent.com/ZXv2Qgn_3PBmbA87hvCW0UA5YtFCMjCuUQuvkbZMUf8VhfZOqDE_4cg4oBk4GEjiCQ",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
 }
